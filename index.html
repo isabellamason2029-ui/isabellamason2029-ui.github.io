@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Journalism Portfolio</title>
+<meta name="claude:search" content="A minimal journalism portfolio with pages for video, print, photography and an about section. Visitors browse work samples on a clean white layout. Draft with placeholder content.">
+<style>@import url("https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap");
+:root{--bg:#faf6f4;--fg:#24171a;--mute:#6b595d;--line:#dfcfd2;--ph:#eddfe1;--accent:#8e2f48}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 Jost,"Helvetica Neue",Helvetica,Arial,sans-serif;max-width:1100px;margin:auto;padding:28px 24px}
+a{color:inherit;text-decoration:none} a:hover{text-decoration:underline}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.name{font-size:22px;letter-spacing:.08em;text-transform:uppercase}
+nav{display:flex;gap:24px;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+nav a[aria-current]{border-bottom:1px solid var(--fg)}
+main{min-height:60vh;padding:40px 0}
+section{display:none} section.on{display:block}
+h1{font-weight:300;font-size:clamp(28px,5vw,46px);letter-spacing:.06em;text-transform:uppercase;line-height:1.2}
+h2{font-weight:400;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:24px}
+h3{font-size:17px;font-weight:500;margin-top:10px}
+p,span{color:var(--mute);font-size:14px}
+.intro{margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:32px 24px}
+.ph{background:var(--ph);display:flex;align-items:center;justify-content:center;color:var(--mute);font-size:14px}
+.wide{aspect-ratio:16/9} .tall{aspect-ratio:4/5} .square{aspect-ratio:1}
+.photos{columns:3 260px;column-gap:16px} .photos .ph{margin-bottom:16px;break-inside:avoid}
+ul{list-style:none} li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;padding:20px 0;border-bottom:1px solid var(--line)} li h3{margin:0}
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px}
+.about p{color:var(--fg);font-size:16px;margin-bottom:16px}
+footer{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-wrap:wrap;gap:24px;font-size:13px;color:var(--mute)}
+
+header{border-bottom:0;background:var(--accent);color:var(--bg);box-shadow:0 0 0 100vmax var(--accent);clip-path:inset(0 -100vmax);padding:28px 0;margin-top:-28px}
+.name{font-size:clamp(28px,6vw,44px);font-weight:300}
+nav a[aria-current]{border-color:var(--bg)}
+h1{color:var(--accent);font-size:clamp(34px,8vw,80px);max-width:11ch}
+h2{color:var(--accent);font-size:28px;font-weight:300;border-bottom:1px solid var(--accent);padding-bottom:8px}
+.intro{border-bottom:1px solid var(--accent);padding-bottom:24px}
+#home .card:first-child{grid-column:1/-1} #home .card:first-child .ph{aspect-ratio:21/9}
+ul{counter-reset:n} li{counter-increment:n;justify-content:flex-start} li::before{content:"0" counter(n);color:var(--accent);font-size:28px;font-weight:300;line-height:1} li div{flex:1 1 240px}
+a.card:hover h3{color:var(--accent)}
+</style></head><body>
+<header><a class="name" href="#about">Your Name</a>
+<nav><a href="#video">Video</a><a href="#print">Print</a></nav></header>
+<main>
+<section id="video"><h2>Video</h2><div class="grid"><figure class="card"><div class="ph wide">▶</div><h3>Video story title 1</h3><p>Outlet · Month Year · Your role (reported, shot, edited)</p></figure><figure class="card"><div class="ph wide">▶</div><h3>Video story title 2</h3><p>Outlet · Month Year · Your role (reported, shot, edited)</p></figure><figure class="card"><div class="ph wide">▶</div><h3>Video story title 3</h3><p>Outlet · Month Year · Your role (reported, shot, edited)</p></figure><figure class="card"><div class="ph wide">▶</div><h3>Video story title 4</h3><p>Outlet · Month Year · Your role (reported, shot, edited)</p></figure></div></section>
+<section id="print"><h2>Print</h2><ul><li><div><h3>Print story headline 1</h3><p>One sentence on what the story found or why it mattered.</p></div><span>Outlet · Month Year</span></li><li><div><h3>Print story headline 2</h3><p>One sentence on what the story found or why it mattered.</p></div><span>Outlet · Month Year</span></li><li><div><h3>Print story headline 3</h3><p>One sentence on what the story found or why it mattered.</p></div><span>Outlet · Month Year</span></li><li><div><h3>Print story headline 4</h3><p>One sentence on what the story found or why it mattered.</p></div><span>Outlet · Month Year</span></li><li><div><h3>Print story headline 5</h3><p>One sentence on what the story found or why it mattered.</p></div><span>Outlet · Month Year</span></li></ul></section>
+<section id="about" class="on"><h2>About me</h2><div class="about"><div class="ph tall">Your portrait</div><div>
+<p>I'm Your Name, a video and print journalist based in Your City. I report on [your beats].</p>
+<p>I got my start in audio in high school, and I'm now building out my photography.</p>
+<p>Email: you@example.com</p></div></div></section>
+</main>
+<footer><span>you@example.com</span><span>LinkedIn</span><span>Instagram</span></footer>
+<script>
+function show(){var id=location.hash.slice(1);if(!document.querySelector('section[id="'+id+'"]'))id='about';
+document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===id));
+document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)}
+addEventListener('hashchange',show);show();
+</script></body></html>
